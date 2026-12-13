@@ -1,31 +1,82 @@
-# Lab 1 Web Platform RIA Architecture — MboaChop Web
 
-This is the complete final project state supplied with the IUC RIA practical materials for this lab. It includes the application source and checkpoint tests. Intermediate step snapshots, lecturer exercise overlays and deliberate broken examples are not included in this ready-to-run copy.
+# Lab 1 — Web Platform and RIA Architecture
 
-## Run on Windows (VS Code CMD terminal)
+## 1. Introduction
 
-1. Open this folder in VS Code.
-2. Run `npm ci` once to install the exact versions from `package-lock.json`.
-3. Run `npm test` to run the lab checkpoint tests.
-4. Run `npm run typecheck` to check TypeScript.
-5. Run `npm run build` to create the production build.
-6. Run `npm run dev` to start the local development server; open the URL printed in the terminal.
+In this lab, I worked on the first part of the MboaChop Web application. The project focuses on presenting the menu of Chez Maman Suzanne using different web application architectures: Multi-Page Application (MPA), Single-Page Application (SPA), and Server-Side Rendering (SSR).
 
-## GitHub
+I also explored how web pages are loaded, rendered, and updated in the browser.
 
-After testing, create an empty GitHub repository, then run these commands in this folder (replace the URL with your own repository URL):
+## 2. Objectives
 
-```cmd
-git init
-git add .
-git commit -m "Complete Lab 1 Web Platform RIA Architecture"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-git push -u origin main
+The main objectives of this lab were to:
+
+- Set up a web project using Node.js, npm, Vite, and TypeScript.
+- Work with menu data and display prices in FCFA.
+- Create a traditional HTML page and a client-rendered page.
+- Implement a Server-Side Rendering example.
+- Understand the Critical Rendering Path.
+- Study JavaScript tasks, microtasks, and the event loop.
+- Identify and improve long-running JavaScript tasks.
+- Fetch data using HTTP requests.
+- Inspect browser network requests.
+- Implement accessible page controls.
+- Compare MPA, SPA, and SSR architectures.
+- Generate a production build.
+
+## 3. Technologies and Tools
+
+- HTML5
+- CSS3
+- JavaScript
+- TypeScript
+- Node.js
+- npm
+- Vite
+- Vitest
+- Browser Developer Tools
+
+## 4. Project Structure
+
+- `public/`: Contains static files, menu data, and stylesheets.
+- `src/lib/`: Contains shared utilities and application logic.
+- `src/menu/`: Contains menu rendering functions.
+- `src/lab/`: Contains event-loop and performance experiments.
+- `src/checkpoints/`: Contains the tests for the different lab steps.
+- `scripts/`: Contains scripts used for server-side rendering.
+
+## 5. Installation and Execution
+
+To install the project dependencies:
+
+```bash
+npm install
 ```
 
-Do not commit `node_modules/` or `dist/`; the supplied `.gitignore` excludes generated files.
+To start the development server:
 
-## Important
+```bash
+npm run dev
+```
 
-These folders are cumulative course milestones: Lab 2 continues Lab 1, and Lab 3 continues Lab 2. Keep each lab folder as a separate milestone/repository or commit the milestone before moving to the next one. The original student workbooks remain the authority for the required step-by-step learning tasks.
+To run the tests:
+
+```bash
+npm test
+```
+
+To execute the SSR example:
+
+```bash
+npm run ssr
+```
+
+To generate the production build:
+
+```bash
+npm run build
+```
+
+## 6. Conclusion
+
+This lab helped me understand the foundations of Rich Internet Applications. I gained practical experience with web application architectures, browser rendering, JavaScript execution, and performance optimization.
