@@ -1,27 +1,69 @@
-# MboaChop Web — Unit 1 project
+# MboaChop Web — Lab 1
 
-The project students build in RIA 305 Unit 1 (*The Web Platform and RIA
-Architecture*): one vendor menu (Chez Maman Suzanne, from the course seed)
-delivered three ways — a hand-written HTML page (MPA), a client-rendered page
-(SPA) and a server-rendered string (SSR) — plus event-loop and
-critical-rendering-path experiments, all checked by Vitest.
+## Introduction
 
-```sh
-npm install        # once
-npm run dev        # http://localhost:5173/ (SPA) and /menu.html (MPA)
-npm test           # every checkpoint; npm test -- step07 runs one step
-npm run ssr        # print the server-rendered page
-npm run build      # type-check, then production build in dist/
-```
+In this lab, I worked on a web project called MboaChop Web. The project is based on a food vendor named Chez Maman Suzanne.
 
-| Folder | What it holds |
-|---|---|
-| `public/` | `menu.html` and `menu.css` (served as they are), `data/chez-maman-suzanne.json` |
-| `src/lib/` | data types, FCFA formatter, menu loader, critical-path analyser, request log |
-| `src/menu/` | the two renderers: DOM (`render-dom.ts`) and HTML string (`render-html.ts`) |
-| `src/lab/` | event-loop and long-task experiments |
-| `src/checkpoints/` | one test file per workbook step (`stepNN-*.test.ts`) |
-| `scripts/ssr.ts` | the server-side rendering script (`npm run ssr`) |
-| `steps/` | the earlier version of a file a later step rewrites, and `manifest.json` (which step adds which file) |
-| `exercises/exNN/` | lecturer copy: the solution of each "Try it" exercise and its acceptance test, laid out as files to copy over the project |
-| `pitfalls/` | the wrong versions quoted in the pitfall boxes and the debugging corner (each makes a named test or command fail) |
+The main purpose of this lab was to understand how web applications work and how the same website can be displayed using different approaches.
+
+## What I Worked On
+
+I developed and studied three ways of displaying the vendor's menu:
+
+- **MPA (Multi-Page Application):** A menu displayed using a normal HTML page.
+- **SPA (Single-Page Application):** A page where JavaScript and the DOM are used to display the content.
+- **SSR (Server-Side Rendering):** A page generated as an HTML string on the server side.
+
+I also worked on experiments related to the JavaScript event loop, long-running tasks and the critical rendering path.
+
+These activities helped me understand how browsers process and display web pages.
+
+## Technologies Used
+
+- HTML
+- CSS
+- JavaScript and TypeScript
+- Node.js
+- npm
+- Vite
+- Vitest
+
+## Project Structure
+
+- `public/`: Contains the HTML page, CSS file and menu data.
+- `src/lib/`: Contains the main utility functions, data types and menu loader.
+- `src/menu/`: Contains the DOM and HTML rendering functions.
+- `src/lab/`: Contains the event-loop and long-task experiments.
+- `src/checkpoints/`: Contains the tests for the different steps.
+- `scripts/ssr.ts`: Contains the server-side rendering script.
+- `steps/`: Contains earlier versions of files used during the lab.
+- `exercises/`: Contains the practical exercise solutions.
+- `pitfalls/`: Contains examples of common mistakes and their tests.
+
+## How to Run the Project
+
+First, I install the project dependencies:
+
+    npm install
+
+To start the development server:
+
+    npm run dev
+
+To run the tests:
+
+    npm test
+
+To display the server-rendered page:
+
+    npm run ssr
+
+To build the project:
+
+    npm run build
+
+## Conclusion
+
+Through this first lab, I learned the differences between MPA, SPA and SSR. I also improved my understanding of how the browser renders a page and how JavaScript handles different tasks.
+
+This lab gave me the foundation for working on the next parts of the MboaChop Web project.
