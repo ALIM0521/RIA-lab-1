@@ -1,69 +1,42 @@
-# MboaChop Web — Lab 1
 
-## Introduction
+# Lab 1 — Web Platform and RIA Architecture
 
-In this lab, I worked on a web project called MboaChop Web. The project is based on a food vendor named Chez Maman Suzanne.
+## 1. Work Done
 
-The main purpose of this lab was to understand how web applications work and how the same website can be displayed using different approaches.
+In this lab, I worked on understanding how web applications operate and how browsers display web pages.
 
-## What I Worked On
+I used the MboaChop project to study different ways of presenting the same content to users.
 
-I developed and studied three ways of displaying the vendor's menu:
+## 2. Main Activities
 
-- **MPA (Multi-Page Application):** A menu displayed using a normal HTML page.
-- **SPA (Single-Page Application):** A page where JavaScript and the DOM are used to display the content.
-- **SSR (Server-Side Rendering):** A page generated as an HTML string on the server side.
+During the practical work, I focused on the following activities:
 
-I also worked on experiments related to the JavaScript event loop, long-running tasks and the critical rendering path.
+- Creating a traditional web page using the MPA approach.
+- Understanding how a Single-Page Application (SPA) displays content.
+- Studying Server-Side Rendering (SSR).
+- Comparing the three approaches and understanding their differences.
+- Studying the critical rendering path and how a browser displays a page.
+- Experimenting with the JavaScript event loop.
+- Observing how long-running tasks can affect the responsiveness of a page.
 
-These activities helped me understand how browsers process and display web pages.
+## 3. What I Understood
 
-## Technologies Used
+I understood that MPA, SPA and SSR are different approaches to building web applications.
 
-- HTML
-- CSS
-- JavaScript and TypeScript
-- Node.js
-- npm
-- Vite
-- Vitest
+I also learned that the browser must process HTML, CSS and JavaScript before displaying a page properly.
 
-## Project Structure
+The event loop helped me understand how JavaScript manages synchronous and asynchronous operations.
 
-- `public/`: Contains the HTML page, CSS file and menu data.
-- `src/lib/`: Contains the main utility functions, data types and menu loader.
-- `src/menu/`: Contains the DOM and HTML rendering functions.
-- `src/lab/`: Contains the event-loop and long-task experiments.
-- `src/checkpoints/`: Contains the tests for the different steps.
-- `scripts/ssr.ts`: Contains the server-side rendering script.
-- `steps/`: Contains earlier versions of files used during the lab.
-- `exercises/`: Contains the practical exercise solutions.
-- `pitfalls/`: Contains examples of common mistakes and their tests.
+I also understood why long-running tasks should be avoided because they can make a web page less responsive.
 
-## How to Run the Project
+## 4. Difficulties and Observations
 
-First, I install the project dependencies:
+One important thing I had to understand was the difference between how a page is generated and how it is displayed.
 
-    npm install
+Comparing MPA, SPA and SSR helped me understand these differences more clearly.
 
-To start the development server:
+## 5. Conclusion
 
-    npm run dev
+This first lab helped me understand the basic architecture of web applications and how browsers work.
 
-To run the tests:
-
-    npm test
-
-To display the server-rendered page:
-
-    npm run ssr
-
-To build the project:
-
-    npm run build
-
-## Conclusion
-
-Through this first lab, I learned the differences between MPA, SPA and SSR. I also improved my understanding of how the browser renders a page and how JavaScript handles different tasks.
-
-This lab gave me the foundation for working on the next parts of the MboaChop Web project.
+It also gave me a better foundation for the next practical activities, especially the use of TypeScript and the development of interactive web pages.
